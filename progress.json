@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:45:53.756Z",
+  "generated_at": "2026-12-13T15:51:00.721Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -362,6 +362,19 @@
       "path": "problems/1268-tensor-puzzle-ones-vector-from-first-principles",
       "first_solved_at": "2026-12-13T15:45:52.804Z",
       "last_pushed_at": "2026-12-13T15:45:52.804Z",
+      "language": "python",
+      "lines": 8
+    },
+    "problem:880": {
+      "kind": "problem",
+      "id": "880",
+      "title": "Create a Float Tensor from a Python List",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/880",
+      "path": "problems/0880-create-a-float-tensor-from-a-python-list",
+      "first_solved_at": "2026-12-13T15:50:59.855Z",
+      "last_pushed_at": "2026-12-13T15:50:59.855Z",
       "language": "python",
       "lines": 8
     }
