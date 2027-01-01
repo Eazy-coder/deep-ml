@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**45** solved · 38 problems · 0 labs · 0 math · 7 intuition
+**46** solved · 38 problems · 0 labs · 0 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -61,6 +61,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Average speed](https://www.deep-ml.com/intuition/average-speed) | easy | 2027-01-01 | [solution](intuition/average-speed-average-speed) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2027-01-01 | [solution](intuition/fair-share-fair-share) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2027-01-01 | [solution](intuition/grade-calculator-grade-calculator) |
+| [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2027-01-01 | [solution](intuition/how-spread-out-how-spread-out) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2027-01-01 | [solution](intuition/the-billionaire-the-billionaire) |
 
 ---
