@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:08:41.840Z",
+  "generated_at": "2027-01-01T12:16:27.551Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -741,6 +741,19 @@
       "last_pushed_at": "2027-01-01T12:08:40.939Z",
       "language": "python",
       "lines": 7
+    },
+    "problem:44": {
+      "kind": "problem",
+      "id": "44",
+      "title": "Leaky ReLU Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/44",
+      "path": "problems/0044-leaky-relu-activation-function",
+      "first_solved_at": "2027-01-01T12:16:26.313Z",
+      "last_pushed_at": "2027-01-01T12:16:26.313Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
