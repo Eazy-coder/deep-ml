@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:57:21.933Z",
+  "generated_at": "2027-01-01T12:08:41.840Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -726,6 +726,19 @@
       "path": "problems/0042-implement-relu-activation-function",
       "first_solved_at": "2027-01-01T11:57:21.180Z",
       "last_pushed_at": "2027-01-01T11:57:21.180Z",
+      "language": "python",
+      "lines": 7
+    },
+    "problem:43": {
+      "kind": "problem",
+      "id": "43",
+      "title": "Implement Ridge Regression Loss Function",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/43",
+      "path": "problems/0043-implement-ridge-regression-loss-function",
+      "first_solved_at": "2027-01-01T12:08:40.939Z",
+      "last_pushed_at": "2027-01-01T12:08:40.939Z",
       "language": "python",
       "lines": 7
     }
