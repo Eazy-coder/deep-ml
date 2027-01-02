@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T13:24:39.104Z",
+  "generated_at": "2027-01-02T13:25:42.161Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -908,6 +908,19 @@
       "path": "problems/0076-calculate-cosine-similarity-between-vectors",
       "first_solved_at": "2027-01-02T13:24:38.175Z",
       "last_pushed_at": "2027-01-02T13:24:38.175Z",
+      "language": "python",
+      "lines": 14
+    },
+    "problem:83": {
+      "kind": "problem",
+      "id": "83",
+      "title": "Dot Product Calculator",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/83",
+      "path": "problems/0083-dot-product-calculator",
+      "first_solved_at": "2027-01-02T13:25:41.465Z",
+      "last_pushed_at": "2027-01-02T13:25:41.465Z",
       "language": "python",
       "lines": 14
     }
