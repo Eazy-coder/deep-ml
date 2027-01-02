@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T13:34:11.509Z",
+  "generated_at": "2027-01-02T13:41:19.573Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -962,6 +962,19 @@
       "last_pushed_at": "2027-01-02T13:34:10.525Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:95": {
+      "kind": "problem",
+      "id": "95",
+      "title": "Calculate the Phi Coefficient",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/95",
+      "path": "problems/0095-calculate-the-phi-coefficient",
+      "first_solved_at": "2027-01-02T13:41:18.221Z",
+      "last_pushed_at": "2027-01-02T13:41:18.221Z",
+      "language": "python",
+      "lines": 24
     }
   }
 }
