@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T13:43:30.213Z",
+  "generated_at": "2027-01-02T13:47:58.258Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -988,6 +988,19 @@
       "last_pushed_at": "2027-01-02T13:43:29.496Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:97": {
+      "kind": "problem",
+      "id": "97",
+      "title": "Implement the ELU Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/97",
+      "path": "problems/0097-implement-the-elu-activation-function",
+      "first_solved_at": "2027-01-02T13:47:57.298Z",
+      "last_pushed_at": "2027-01-02T13:47:57.298Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
