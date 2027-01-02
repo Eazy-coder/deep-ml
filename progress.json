@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T13:50:37.074Z",
+  "generated_at": "2027-01-02T13:51:41.839Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -1025,6 +1025,19 @@
       "path": "problems/0100-implement-the-softsign-activation-function",
       "first_solved_at": "2027-01-02T13:50:36.301Z",
       "last_pushed_at": "2027-01-02T13:50:36.301Z",
+      "language": "python",
+      "lines": 14
+    },
+    "problem:102": {
+      "kind": "problem",
+      "id": "102",
+      "title": "Implement the Swish Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/102",
+      "path": "problems/0102-implement-the-swish-activation-function",
+      "first_solved_at": "2027-01-02T13:51:41.095Z",
+      "last_pushed_at": "2027-01-02T13:51:41.095Z",
       "language": "python",
       "lines": 14
     }
